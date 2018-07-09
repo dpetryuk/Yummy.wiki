@@ -1,7 +1,7 @@
-Welcome to the Yummy wiki!
+# Welcome to the Yummy wiki!
 
 
-**Backlog of User Stories**
+## **Backlog of User Stories**
 
 ***
 
